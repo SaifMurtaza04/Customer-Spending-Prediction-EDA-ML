@@ -123,25 +123,4 @@ The goal of this project is to:
 * Basic models used (can be improved with advanced techniques)
 * Limited feature engineering
 
----
 
-## 🚀 Future Improvements
-
-* Use advanced models (Random Forest, XGBoost)
-* Perform hyperparameter tuning
-* Add data normalization and scaling
-* Improve clustering with K-Means / DBSCAN
-* Deploy model as a web app
-
----
-
-## 👨‍💻 Author
-
-**Muhammad Saif Murtaza**
-FAST-NUCES
-
----
-
-## 📜 License
-
-This project is open-source and available under the MIT License.
